@@ -1,0 +1,25 @@
+{
+  "name": "cipher-mcp-registry",
+  "version": "0.1.0",
+  "private": true,
+  "description": "x402-gated Official MCP Registry search API — pay $0.005 USDC on Base per keyword search",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "16.0.10",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.13.4",
+    "@types/react": "19.0.0",
+    "@types/react-dom": "19.0.0",
+    "typescript": "5.7.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
